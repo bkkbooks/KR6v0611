@@ -1,0 +1,2092 @@
+canonical_identifier: bkk:krp/KR6v0611/Y/v1
+canonical_location: https://kanripo.org/bkk/KR6v0611/Y/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 說一切有部為主的論書與論師之研究
+  identifiers:
+    krp: KR6v0611
+    cbeta: Y36n0034
+    cbeta_old_id: Y36n0034
+    authorityid: CA0008353
+    json_key: Y0034
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/Y/Y36/Y36n0034.xml
+    old_id: Y36n0034
+  edition:
+    short: 'Y'
+assets:
+  parts:
+  - {seq: 1, filename: KR6v0611_001-Y.yaml, hash: 'sha256:678ee07c7c3e39d0222c461382ef9881f10855b3919e2e6f8198d56ce3575078'}
+  - {seq: 2, filename: KR6v0611_002-Y.yaml, hash: 'sha256:285a9999771e56628b936a5e47eb18780405373f85d90fa6ac0e3dee1fc0e53c'}
+  - {seq: 3, filename: KR6v0611_003-Y.yaml, hash: 'sha256:0394ba61a22158cce99f882a47aa1f85af55d049d650918dd4bb65614e54f7f5'}
+  - {seq: 4, filename: KR6v0611_004-Y.yaml, hash: 'sha256:df858bab54de6cb866ad584890c46376112db5d0a88adca2ebecffdc7258116f'}
+  - {seq: 5, filename: KR6v0611_005-Y.yaml, hash: 'sha256:5be75f45f82ca77329c131baa465d01ad2f0a821d4e77e14f25a0bff2f5fd9f4'}
+  - {seq: 6, filename: KR6v0611_006-Y.yaml, hash: 'sha256:b052cfe74574bf993c6096edfc454762281c29ab0351f135615cdfe5b8b802cf'}
+  - {seq: 7, filename: KR6v0611_007-Y.yaml, hash: 'sha256:2a3fb1c84c5f983fe82597f22e20cd55ea933903fcc4be56022aa80b5206a73c'}
+  - {seq: 8, filename: KR6v0611_008-Y.yaml, hash: 'sha256:6d8c75cec6130cf422cc67560b29890e349e2a2cbe61f9b5f98bba66cbce0a96'}
+  - {seq: 9, filename: KR6v0611_009-Y.yaml, hash: 'sha256:df8ad8d67d697ab4f5321b75f12e513786a55723a0e0094e63401011f3f862d2'}
+  - {seq: 10, filename: KR6v0611_010-Y.yaml, hash: 'sha256:e1d1e577ab74d0596b1205397f7d7f6b79db611078c9c43a93368ef746d48e2c'}
+  - {seq: 11, filename: KR6v0611_011-Y.yaml, hash: 'sha256:4e23fe9b4f9836b534e27570b0ba49d97f09ba2c9d152f72a9c458e67bac80fb'}
+  - {seq: 12, filename: KR6v0611_012-Y.yaml, hash: 'sha256:9e6b593d8e30d56b814f44aacd84b66ed13d2893fd7a14a58e542a942435a369'}
+  - {seq: 13, filename: KR6v0611_013-Y.yaml, hash: 'sha256:3f04a90f4a8664cb1e235fc2ddac5c77cf90ab47d876c96b5d7e0215d4336515'}
+  - {seq: 14, filename: KR6v0611_014-Y.yaml, hash: 'sha256:023d774cc6221fecd3d8b34c07d472824bae3a27330a6c7e175d7113c0f963e3'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0611_001-Y.markers.yaml, hash: 'sha256:2d4730326ff3301c9be652db20728d35e3aabb784cf46f8db4f451e5caff75dc'}
+  - {seq: 2, role: markers, filename: assets/KR6v0611_002-Y.markers.yaml, hash: 'sha256:1a8197b35fb38092b3958ce20783dab7c9adc068194840d92ee1ee6d65d1daf6'}
+  - {seq: 3, role: markers, filename: assets/KR6v0611_003-Y.markers.yaml, hash: 'sha256:0ab3276347b887ac7fdf6854ce4507b2744937b1653d3b170449d7dcf9f7e6cd'}
+  - {seq: 4, role: markers, filename: assets/KR6v0611_004-Y.markers.yaml, hash: 'sha256:e58e5e95f4e970c7294a046b8e4377e89f2683986985fd25b89d077d51281bf1'}
+  - {seq: 5, role: markers, filename: assets/KR6v0611_005-Y.markers.yaml, hash: 'sha256:f14f76015ed8b8bb9348fa647272246a9d4d55bede1978a4d66a5c9a6e8c38da'}
+  - {seq: 6, role: markers, filename: assets/KR6v0611_006-Y.markers.yaml, hash: 'sha256:9a0a9ed20a69be792a5ea055fdd90fc60e55eec54df9900a0bcd3ec34834967e'}
+  - {seq: 7, role: markers, filename: assets/KR6v0611_007-Y.markers.yaml, hash: 'sha256:19b1c914bdf76366cdffca9b489b8732cf668da4d244faf77f10cb813493e432'}
+  - {seq: 8, role: markers, filename: assets/KR6v0611_008-Y.markers.yaml, hash: 'sha256:38e85e9a6d83480eca5f848a7a7cc221d61061f53f293d2a4b165772efe1b9e3'}
+  - {seq: 9, role: markers, filename: assets/KR6v0611_009-Y.markers.yaml, hash: 'sha256:7e7ab5e8a39b691ae2409be77b08c08e4cf36261b291771294cd9d97cc3fcb50'}
+  - {seq: 10, role: markers, filename: assets/KR6v0611_010-Y.markers.yaml, hash: 'sha256:8ef7bd8df6ca4627f573befedda49cd9daad65487030026c3c6979e939d7da9c'}
+  - {seq: 11, role: markers, filename: assets/KR6v0611_011-Y.markers.yaml, hash: 'sha256:2f3488d7c1b1e13374a4f8612ea5579f37a441d97b4f0a9582d4c442d62830ca'}
+  - {seq: 12, role: markers, filename: assets/KR6v0611_012-Y.markers.yaml, hash: 'sha256:fc79b8693eafc0e07ffac0fbc9141e9acf7bd8db8dc3ca5f35886c3c703342d9'}
+  - {seq: 13, role: markers, filename: assets/KR6v0611_013-Y.markers.yaml, hash: 'sha256:2ad01d59eacd526d555416e6b6ae3e7ea388992a2d20b9cabad88f670c9c5fb8'}
+  - {seq: 14, role: markers, filename: assets/KR6v0611_014-Y.markers.yaml, hash: 'sha256:90237f6fd0d7067106ddc0489d3baf777e5243e65e9f89feb52fa7d78f201225'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0611_Y_001-juan-start
+    span:
+    - body
+    - 0
+    - 15965
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0611_Y_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0611_Y_001-mulu-2
+    span:
+    - body
+    - 2245
+    - 2245
+  label: 第一章　序論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0611_Y_001-mulu-3
+    span:
+    - body
+    - 2250
+    - 2250
+  label: 第一節　論書在全體佛教中的意義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0611_Y_001-mulu-4
+    span:
+    - body
+    - 2264
+    - 2264
+  label: 第一項　論書在聖典中的特殊性
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0611_Y_001-mulu-5
+    span:
+    - body
+    - 3265
+    - 3265
+  label: 第二項　論書與部派教義的發達
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0611_Y_001-mulu-6
+    span:
+    - body
+    - 3954
+    - 3954
+  label: 第三項　論書與論書的作者——論師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0611_Y_001-mulu-7
+    span:
+    - body
+    - 4596
+    - 4596
+  label: 第四項　論書在「佛法」與「大乘佛法」間的意義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0611_Y_001-mulu-8
+    span:
+    - body
+    - 5631
+    - 5631
+  label: 第二節　部派佛教與論書
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0611_Y_001-mulu-9
+    span:
+    - body
+    - 5641
+    - 5641
+  label: 第一項　論書為部派佛教的作品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0611_Y_001-mulu-10
+    span:
+    - body
+    - 6497
+    - 6497
+  label: 第二項　部派的統系
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0611_Y_001-mulu-11
+    span:
+    - body
+    - 7081
+    - 7081
+  label: 第三項　大眾部系的根本論書
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0611_Y_001-mulu-12
+    span:
+    - body
+    - 8598
+    - 8598
+  label: 第四項　上座部系的根本論書
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0611_Y_001-mulu-13
+    span:
+    - body
+    - 9706
+    - 9706
+  label: 第三節　優波提舍、摩呾理迦、阿毘達磨
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0611_Y_001-mulu-14
+    span:
+    - body
+    - 9721
+    - 9721
+  label: 第一項　優波提舍
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0611_Y_001-mulu-15
+    span:
+    - body
+    - 11295
+    - 11295
+  label: 第二項　摩呾理迦
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0611_Y_001-mulu-16
+    span:
+    - body
+    - 13275
+    - 13275
+  label: 第三項　阿毘達磨
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0611_Y_002-juan-start
+    span:
+    - body
+    - 0
+    - 15826
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0611_Y_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第二章　阿毘達磨的起源與成立
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0611_Y_002-mulu-2
+    span:
+    - body
+    - 13
+    - 13
+  label: 第一節　阿毘達磨論的起源
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0611_Y_002-mulu-3
+    span:
+    - body
+    - 24
+    - 24
+  label: 第一項　「論阿毘達磨論」
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0611_Y_002-mulu-4
+    span:
+    - body
+    - 1395
+    - 1395
+  label: 第二項　問答「毘陀羅論」
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0611_Y_002-mulu-5
+    span:
+    - body
+    - 3501
+    - 3501
+  label: 第三項　「毘崩伽」——經的分別
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0611_Y_002-mulu-6
+    span:
+    - body
+    - 4295
+    - 4295
+  label: 第四項　阿毘達磨論師
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0611_Y_002-mulu-7
+    span:
+    - body
+    - 7011
+    - 7011
+  label: 第二節　阿毘達磨論的成立
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0611_Y_002-mulu-8
+    span:
+    - body
+    - 7022
+    - 7022
+  label: 第一項　「成立」的意義
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0611_Y_002-mulu-9
+    span:
+    - body
+    - 7706
+    - 7706
+  label: 第二項　舍利弗阿毘曇論的剖視
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0611_Y_002-mulu-10
+    span:
+    - body
+    - 8347
+    - 8347
+  label: 第三項　阿毘達磨論初型
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0611_Y_002-mulu-11
+    span:
+    - body
+    - 9306
+    - 9306
+  label: 第四項　阿毘達磨論的新開展
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0611_Y_002-mulu-12
+    span:
+    - body
+    - 12091
+    - 12091
+  label: 第五項　攝與相應
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0611_Y_002-mulu-13
+    span:
+    - body
+    - 13509
+    - 13509
+  label: 第六項　因緣的論究
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0611_Y_002-mulu-14
+    span:
+    - body
+    - 14119
+    - 14119
+  label: 第七項　結說阿毘達磨成立的歷程
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0611_Y_003-juan-start
+    span:
+    - body
+    - 0
+    - 10594
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0611_Y_003-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第三章　說一切有部及其論書
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0611_Y_003-mulu-2
+    span:
+    - body
+    - 12
+    - 12
+  label: 第一節　一切有與說一切有部
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0611_Y_003-mulu-3
+    span:
+    - body
+    - 24
+    - 24
+  label: 第一項　一切有的定義
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0611_Y_003-mulu-4
+    span:
+    - body
+    - 1627
+    - 1627
+  label: 第二項　說一切有部的成立
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0611_Y_003-mulu-5
+    span:
+    - body
+    - 3211
+    - 3211
+  label: 第二節　說一切有部的師承
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0611_Y_003-mulu-6
+    span:
+    - body
+    - 3222
+    - 3222
+  label: 第一項　五師相承
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0611_Y_003-mulu-7
+    span:
+    - body
+    - 5883
+    - 5883
+  label: 第二項　摩田提與罽賓
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0611_Y_003-mulu-8
+    span:
+    - body
+    - 7686
+    - 7686
+  label: 第三項　阿毘達磨論宗迦旃延尼子
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0611_Y_003-mulu-9
+    span:
+    - body
+    - 9242
+    - 9242
+  label: 第三節　說一切有部阿毘達磨論
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0611_Y_004-juan-start
+    span:
+    - body
+    - 0
+    - 17163
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0611_Y_004-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第四章　六分阿毘達磨論
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0611_Y_004-mulu-2
+    span:
+    - body
+    - 10
+    - 10
+  label: 第一節　總說
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0611_Y_004-mulu-3
+    span:
+    - body
+    - 1157
+    - 1157
+  label: 第二節　阿毘達磨法蘊足論
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0611_Y_004-mulu-4
+    span:
+    - body
+    - 4230
+    - 4230
+  label: 第三節　阿毘達磨集異門足論
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0611_Y_004-mulu-5
+    span:
+    - body
+    - 4994
+    - 4994
+  label: 第四節　阿毘達磨施設足論
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0611_Y_004-mulu-6
+    span:
+    - body
+    - 5005
+    - 5005
+  label: 第一項　品目與撰述的推論
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0611_Y_004-mulu-7
+    span:
+    - body
+    - 7089
+    - 7089
+  label: 第二項　施設論與說一切有部
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0611_Y_004-mulu-8
+    span:
+    - body
+    - 8733
+    - 8733
+  label: 第五節　阿毘達磨品類足論
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0611_Y_004-mulu-9
+    span:
+    - body
+    - 8744
+    - 8744
+  label: 第一項　傳譯與作者
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0611_Y_004-mulu-10
+    span:
+    - body
+    - 12159
+    - 12159
+  label: 第二項　世友品類論的特色
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0611_Y_004-mulu-11
+    span:
+    - body
+    - 13707
+    - 13707
+  label: 第六節　阿毘達磨界身足論
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0611_Y_004-mulu-12
+    span:
+    - body
+    - 15391
+    - 15391
+  label: 第七節　阿毘達磨識身足論
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0611_Y_005-juan-start
+    span:
+    - body
+    - 0
+    - 23947
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0611_Y_005-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第五章　發智論與大毘婆沙論
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0611_Y_005-mulu-2
+    span:
+    - body
+    - 12
+    - 12
+  label: 第一節　阿毘達磨發智論
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0611_Y_005-mulu-3
+    span:
+    - body
+    - 22
+    - 22
+  label: 第一項　翻譯與組織
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0611_Y_005-mulu-4
+    span:
+    - body
+    - 1757
+    - 1757
+  label: 第二項　發智論與六分阿毘達磨
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0611_Y_005-mulu-5
+    span:
+    - body
+    - 3007
+    - 3007
+  label: 第三項　法相的如實分別
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0611_Y_005-mulu-6
+    span:
+    - body
+    - 6354
+    - 6354
+  label: 第四項　四十二章
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0611_Y_005-mulu-7
+    span:
+    - body
+    - 9217
+    - 9217
+  label: 第五項　分別思擇的論法
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0611_Y_005-mulu-8
+    span:
+    - body
+    - 10226
+    - 10226
+  label: 第二節　阿毘達磨大毘婆沙論
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0611_Y_005-mulu-9
+    span:
+    - body
+    - 10238
+    - 10238
+  label: 第一項　毘婆沙論的傳譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0611_Y_005-mulu-10
+    span:
+    - body
+    - 11796
+    - 11796
+  label: 第二項　編集的時代與地點
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0611_Y_005-mulu-11
+    span:
+    - body
+    - 13624
+    - 13624
+  label: 第三項　編集的因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0611_Y_005-mulu-12
+    span:
+    - body
+    - 15448
+    - 15448
+  label: 第四項　編集者與編集概況
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0611_Y_005-mulu-13
+    span:
+    - body
+    - 18404
+    - 18404
+  label: 第五項　論義略說
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0611_Y_006-juan-start
+    span:
+    - body
+    - 0
+    - 19207
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0611_Y_006-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第六章　說一切有部的四大論師
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0611_Y_006-mulu-2
+    span:
+    - body
+    - 13
+    - 13
+  label: 第一節　大德法救
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0611_Y_006-mulu-3
+    span:
+    - body
+    - 20
+    - 20
+  label: 第一項　大德與大德法救
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0611_Y_006-mulu-4
+    span:
+    - body
+    - 1203
+    - 1203
+  label: 第二項　持經譬喻大師
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0611_Y_006-mulu-5
+    span:
+    - body
+    - 1885
+    - 1885
+  label: 第三項　大德法救的思想
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0611_Y_006-mulu-6
+    span:
+    - body
+    - 4853
+    - 4853
+  label: 第四項　大德法救的菩薩觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0611_Y_006-mulu-7
+    span:
+    - body
+    - 5633
+    - 5633
+  label: 第五項　法救的事跡與時代
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0611_Y_006-mulu-8
+    span:
+    - body
+    - 6776
+    - 6776
+  label: 第二節　覺天
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0611_Y_006-mulu-9
+    span:
+    - body
+    - 7906
+    - 7906
+  label: 第三節　世友
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0611_Y_006-mulu-10
+    span:
+    - body
+    - 7911
+    - 7911
+  label: 第一項　事跡與著作
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0611_Y_006-mulu-11
+    span:
+    - body
+    - 9318
+    - 9318
+  label: 第二項　世友菩薩為婆沙上座的傳說
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0611_Y_006-mulu-12
+    span:
+    - body
+    - 10338
+    - 10338
+  label: 第三項　世友論義的特色
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0611_Y_006-mulu-13
+    span:
+    - body
+    - 11293
+    - 11293
+  label: 第四節　妙音
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0611_Y_006-mulu-14
+    span:
+    - body
+    - 11298
+    - 11298
+  label: 第一項　傳說的事跡
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0611_Y_006-mulu-15
+    span:
+    - body
+    - 12072
+    - 12072
+  label: 第二項　妙音的論義
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0611_Y_006-mulu-16
+    span:
+    - body
+    - 14328
+    - 14328
+  label: 第五節　四大論師的三世觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0611_Y_006-mulu-17
+    span:
+    - body
+    - 14339
+    - 14339
+  label: 第一項　總說
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0611_Y_006-mulu-18
+    span:
+    - body
+    - 15404
+    - 15404
+  label: 第二項　四家異義的研究
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0611_Y_006-mulu-19
+    span:
+    - body
+    - 18277
+    - 18277
+  label: 第三項　譬喻者的三世觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0611_Y_007-juan-start
+    span:
+    - body
+    - 0
+    - 15351
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0611_Y_007-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第七章　大毘婆沙論的諸大論師
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0611_Y_007-mulu-2
+    span:
+    - body
+    - 13
+    - 13
+  label: 第一節　西方系的阿毘達磨論師
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0611_Y_007-mulu-3
+    span:
+    - body
+    - 26
+    - 26
+  label: 第一項　健馱羅師、西方師、外國師
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0611_Y_007-mulu-4
+    span:
+    - body
+    - 1110
+    - 1110
+  label: 第二項　迦濕彌羅師與西方學系
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0611_Y_007-mulu-5
+    span:
+    - body
+    - 2860
+    - 2860
+  label: 第二節　脇、富那（望滿）、馬鳴
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0611_Y_007-mulu-6
+    span:
+    - body
+    - 2870
+    - 2870
+  label: 第一項　脇尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0611_Y_007-mulu-7
+    span:
+    - body
+    - 5300
+    - 5300
+  label: 第二項　望滿
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0611_Y_007-mulu-8
+    span:
+    - body
+    - 5872
+    - 5872
+  label: 第三項　馬鳴
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0611_Y_007-mulu-9
+    span:
+    - body
+    - 12409
+    - 12409
+  label: 第三節　其他知名的論師
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0611_Y_007-mulu-10
+    span:
+    - body
+    - 12419
+    - 12419
+  label: 第一項　寂授
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0611_Y_007-mulu-11
+    span:
+    - body
+    - 13039
+    - 13039
+  label: 第二項　眾世
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0611_Y_007-mulu-12
+    span:
+    - body
+    - 13763
+    - 13763
+  label: 第三項　侍毘羅與瞿沙伐摩
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0611_Y_007-mulu-13
+    span:
+    - body
+    - 14440
+    - 14440
+  label: 第四項　達磨難提與達羅達多
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0611_Y_007-mulu-14
+    span:
+    - body
+    - 14768
+    - 14768
+  label: 第五項　佛護
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0611_Y_007-mulu-15
+    span:
+    - body
+    - 14880
+    - 14880
+  label: 第六項　左受
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0611_Y_007-mulu-16
+    span:
+    - body
+    - 15069
+    - 15069
+  label: 第七項　霧尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0611_Y_007-mulu-17
+    span:
+    - body
+    - 15209
+    - 15209
+  label: 第八項　達臘婆與筏素羅
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0611_Y_008-juan-start
+    span:
+    - body
+    - 0
+    - 16534
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0611_Y_008-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第八章　說一切有部的譬喻師
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0611_Y_008-mulu-2
+    span:
+    - body
+    - 12
+    - 12
+  label: 第一節　譬喻者的學風與學說
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0611_Y_008-mulu-3
+    span:
+    - body
+    - 24
+    - 24
+  label: 第一項　譬喻與譬喻師
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0611_Y_008-mulu-4
+    span:
+    - body
+    - 3147
+    - 3147
+  label: 第二項　學風及其影響
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0611_Y_008-mulu-5
+    span:
+    - body
+    - 5323
+    - 5323
+  label: 第三項　譬喻者的思想
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0611_Y_008-mulu-6
+    span:
+    - body
+    - 7061
+    - 7061
+  label: 第二節　婆須蜜菩薩及其論著
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0611_Y_008-mulu-7
+    span:
+    - body
+    - 7073
+    - 7073
+  label: 第一項　尊婆須蜜菩薩所集論與問論
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0611_Y_008-mulu-8
+    span:
+    - body
+    - 8137
+    - 8137
+  label: 第二項　集論的時代與所宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0611_Y_008-mulu-9
+    span:
+    - body
+    - 10380
+    - 10380
+  label: 第三項　論主婆須蜜考
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0611_Y_008-mulu-10
+    span:
+    - body
+    - 12319
+    - 12319
+  label: 第三節　大瑜伽師僧伽羅叉
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0611_Y_008-mulu-11
+    span:
+    - body
+    - 12330
+    - 12330
+  label: 第一項　初期的大瑜伽師
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0611_Y_008-mulu-12
+    span:
+    - body
+    - 13680
+    - 13680
+  label: 第二項　修行道地經
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0611_Y_009-juan-start
+    span:
+    - body
+    - 0
+    - 18011
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0611_Y_009-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第九章　上座別系分別論者
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0611_Y_009-mulu-2
+    span:
+    - body
+    - 11
+    - 11
+  label: 第一節　大毘婆沙論的分別論者
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0611_Y_009-mulu-3
+    span:
+    - body
+    - 24
+    - 24
+  label: 第一項　分別論者與分別說部
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0611_Y_009-mulu-4
+    span:
+    - body
+    - 1665
+    - 1665
+  label: 第二項　分別論者的部派問題
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0611_Y_009-mulu-5
+    span:
+    - body
+    - 3143
+    - 3143
+  label: 第三項　分別論者的思想
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0611_Y_009-mulu-6
+    span:
+    - body
+    - 6064
+    - 6064
+  label: 第二節　舍利弗阿毘曇論
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0611_Y_009-mulu-7
+    span:
+    - body
+    - 6074
+    - 6074
+  label: 第一項　概說
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0611_Y_009-mulu-8
+    span:
+    - body
+    - 7451
+    - 7451
+  label: 第二項　法數的比較研究
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0611_Y_009-mulu-9
+    span:
+    - body
+    - 9447
+    - 9447
+  label: 第三項　十緣說
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0611_Y_009-mulu-10
+    span:
+    - body
+    - 11121
+    - 11121
+  label: 第四項　古型的阿毘達磨論
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0611_Y_009-mulu-11
+    span:
+    - body
+    - 11926
+    - 11926
+  label: 第三節　被稱為分別論者的犢子部
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0611_Y_009-mulu-12
+    span:
+    - body
+    - 11940
+    - 11940
+  label: 第一項　犢子系與說一切有部
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0611_Y_009-mulu-13
+    span:
+    - body
+    - 13589
+    - 13589
+  label: 第二項　三法度論與僧伽斯那
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0611_Y_009-mulu-14
+    span:
+    - body
+    - 16964
+    - 16964
+  label: 第三項　三彌底（部）論
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0611_Y_010-juan-start
+    span:
+    - body
+    - 0
+    - 17029
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0611_Y_010-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第十章　阿毘達磨論的新猷
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0611_Y_010-mulu-2
+    span:
+    - body
+    - 11
+    - 11
+  label: 第一節　總說
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0611_Y_010-mulu-3
+    span:
+    - body
+    - 2048
+    - 2048
+  label: 第二節　阿毘曇甘露味論
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0611_Y_010-mulu-4
+    span:
+    - body
+    - 2058
+    - 2058
+  label: 第一項　全論的組織內容
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0611_Y_010-mulu-5
+    span:
+    - body
+    - 3439
+    - 3439
+  label: 第二項　西方系的阿毘達磨概論
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0611_Y_010-mulu-6
+    span:
+    - body
+    - 5654
+    - 5654
+  label: 第三節　阿毘曇心論
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0611_Y_010-mulu-7
+    span:
+    - body
+    - 5662
+    - 5662
+  label: 第一項　阿毘達磨偈頌的創作
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0611_Y_010-mulu-8
+    span:
+    - body
+    - 7564
+    - 7564
+  label: 第二項　甘露味論與心論
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0611_Y_010-mulu-9
+    span:
+    - body
+    - 8956
+    - 8956
+  label: 第三項　論義與組織的特色
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0611_Y_010-mulu-10
+    span:
+    - body
+    - 10528
+    - 10528
+  label: 第四項　心所法的整理過程
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0611_Y_010-mulu-11
+    span:
+    - body
+    - 11856
+    - 11856
+  label: 第四節　阿毘曇心論的再解說
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0611_Y_010-mulu-12
+    span:
+    - body
+    - 11868
+    - 11868
+  label: 第一項　心論的注釋
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0611_Y_010-mulu-13
+    span:
+    - body
+    - 13230
+    - 13230
+  label: 第二項　優波扇多釋本
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0611_Y_010-mulu-14
+    span:
+    - body
+    - 14043
+    - 14043
+  label: 第三項　廣說莊嚴的雜阿毘曇心論
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0611_Y_011-juan-start
+    span:
+    - body
+    - 0
+    - 26804
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0611_Y_011-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第十一章　經部譬喻師的流行
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0611_Y_011-mulu-2
+    span:
+    - body
+    - 12
+    - 12
+  label: 第一節　說轉部、說經部、譬喻師
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0611_Y_011-mulu-3
+    span:
+    - body
+    - 24
+    - 24
+  label: 第一項　說轉部與說經部
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0611_Y_011-mulu-4
+    span:
+    - body
+    - 1965
+    - 1965
+  label: 第二項　經部與譬喻師
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0611_Y_011-mulu-5
+    span:
+    - body
+    - 2700
+    - 2700
+  label: 第二節　經部本師鳩摩羅多
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0611_Y_011-mulu-6
+    span:
+    - body
+    - 2711
+    - 2711
+  label: 第一項　出世的年代與事跡
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0611_Y_011-mulu-7
+    span:
+    - body
+    - 4439
+    - 4439
+  label: 第二項　鳩摩羅多的論義
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0611_Y_011-mulu-8
+    span:
+    - body
+    - 5676
+    - 5676
+  label: 第三節　經部譬喻師的成立及其派別
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0611_Y_011-mulu-9
+    span:
+    - body
+    - 5691
+    - 5691
+  label: 第一項　興起的時節因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0611_Y_011-mulu-10
+    span:
+    - body
+    - 7061
+    - 7061
+  label: 第二項　經部譬喻師的根本教義
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0611_Y_011-mulu-11
+    span:
+    - body
+    - 8817
+    - 8817
+  label: 第三項　經部譬喻師的派別
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0611_Y_011-mulu-12
+    span:
+    - body
+    - 10889
+    - 10889
+  label: 第四節　上座師資的經部學
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0611_Y_011-mulu-13
+    span:
+    - body
+    - 10900
+    - 10900
+  label: 第一項　一代大師室利邏多
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0611_Y_011-mulu-14
+    span:
+    - body
+    - 11542
+    - 11542
+  label: 第二項　上座——室利邏多的論義
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0611_Y_011-mulu-15
+    span:
+    - body
+    - 14369
+    - 14369
+  label: 第三項　大德邏摩的論義
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0611_Y_011-mulu-16
+    span:
+    - body
+    - 14838
+    - 14838
+  label: 第五節　訶黎跋摩的成實論
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0611_Y_011-mulu-17
+    span:
+    - body
+    - 14849
+    - 14849
+  label: 第一項　論主訶黎跋摩
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0611_Y_011-mulu-18
+    span:
+    - body
+    - 15870
+    - 15870
+  label: 第二項　乘與部的判攝
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0611_Y_011-mulu-19
+    span:
+    - body
+    - 17484
+    - 17484
+  label: 第三項　成實論論義略述
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0611_Y_011-mulu-20
+    span:
+    - body
+    - 19818
+    - 19818
+  label: 第四項　成實論的法數
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0611_Y_011-mulu-21
+    span:
+    - body
+    - 20992
+    - 20992
+  label: 第六節　婆藪跋摩的四諦論
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0611_Y_011-mulu-22
+    span:
+    - body
+    - 21003
+    - 21003
+  label: 第一項　旃延論與佛陀蜜論
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0611_Y_011-mulu-23
+    span:
+    - body
+    - 21966
+    - 21966
+  label: 第二項　廣引論部以明本論的宗要
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0611_Y_011-mulu-24
+    span:
+    - body
+    - 24340
+    - 24340
+  label: 第七節　經部的發展趨勢
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0611_Y_012-juan-start
+    span:
+    - body
+    - 0
+    - 12355
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0611_Y_012-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第十二章　罽賓瑜伽師的發展
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0611_Y_012-mulu-2
+    span:
+    - body
+    - 12
+    - 12
+  label: 第一節　瑜伽師與罽賓
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0611_Y_012-mulu-3
+    span:
+    - body
+    - 21
+    - 21
+  label: 第一項　罽賓是瑜伽勝地
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0611_Y_012-mulu-4
+    span:
+    - body
+    - 812
+    - 812
+  label: 第二項　罽賓瑜伽師的次第興起
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0611_Y_012-mulu-5
+    span:
+    - body
+    - 1821
+    - 1821
+  label: 第二節　聲聞瑜伽師
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0611_Y_012-mulu-6
+    span:
+    - body
+    - 1829
+    - 1829
+  label: 第一項　佛大先禪系考
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0611_Y_012-mulu-7
+    span:
+    - body
+    - 3632
+    - 3632
+  label: 第二項　禪經及其內容
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0611_Y_012-mulu-8
+    span:
+    - body
+    - 6174
+    - 6174
+  label: 第三項　聲聞瑜伽與淨土及秘密瑜伽
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0611_Y_012-mulu-9
+    span:
+    - body
+    - 7906
+    - 7906
+  label: 第三節　大乘瑜伽師
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0611_Y_012-mulu-10
+    span:
+    - body
+    - 7914
+    - 7914
+  label: 第一項　瑜伽綱目與頡隸伐多
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0611_Y_012-mulu-11
+    span:
+    - body
+    - 9708
+    - 9708
+  label: 第二項　彌勒與大乘瑜伽
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0611_Y_012-mulu-12
+    span:
+    - body
+    - 11188
+    - 11188
+  label: 第四節　秘密瑜伽行
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0611_Y_013-juan-start
+    span:
+    - body
+    - 0
+    - 24644
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0611_Y_013-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第十三章　阿毘達磨論義的大論辯
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0611_Y_013-mulu-2
+    span:
+    - body
+    - 14
+    - 14
+  label: 第一節　世親及其論書
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0611_Y_013-mulu-3
+    span:
+    - body
+    - 23
+    - 23
+  label: 第一項　世親及其師承
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0611_Y_013-mulu-4
+    span:
+    - body
+    - 1455
+    - 1455
+  label: 第二項　造俱舍論的傳說與實況
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0611_Y_013-mulu-5
+    span:
+    - body
+    - 5449
+    - 5449
+  label: 第三項　俱舍論宗義辨
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0611_Y_013-mulu-6
+    span:
+    - body
+    - 11862
+    - 11862
+  label: 第四項　俱舍論義的系屬
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0611_Y_013-mulu-7
+    span:
+    - body
+    - 15366
+    - 15366
+  label: 第五項　破我論與（大乘）成業論
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0611_Y_013-mulu-8
+    span:
+    - body
+    - 17910
+    - 17910
+  label: 第二節　順正理論與顯宗論
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0611_Y_013-mulu-9
+    span:
+    - body
+    - 17921
+    - 17921
+  label: 第一項　論破俱舍的眾賢
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0611_Y_013-mulu-10
+    span:
+    - body
+    - 18929
+    - 18929
+  label: 第二項　眾賢傳宏的毘婆沙義
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6v0611_Y_014-juan-start
+    span:
+    - body
+    - 0
+    - 3572
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6v0611_Y_014-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第十四章　其餘論書略述
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6v0611_Y_014-mulu-2
+    span:
+    - body
+    - 10
+    - 10
+  label: 第一節　阿毘達磨俱舍論的宏傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6v0611_Y_014-mulu-3
+    span:
+    - body
+    - 1308
+    - 1308
+  label: 第二節　說一切有部的論書
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6v0611_Y_014-mulu-4
+    span:
+    - body
+    - 2836
+    - 2836
+  label: 第三節　餘部的論書
+  type: mulu
+  level: 1
+hash: sha256:b5453d6a4e8c9c1b28bbec7073ed4c58bda4c58075d34abe41c5f9cbd645781d
