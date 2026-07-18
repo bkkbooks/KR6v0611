@@ -3379,22 +3379,27 @@ markers:
   - {type: indent, offset: 8641, content: 　, id: KR6v0611_Y_009-bkkind339}
   - {type: punctuation, offset: 8641, content: │, id: KR6v0611_Y_009-bkkpn2244}
   - {type: punctuation, offset: 8643, content: (, id: KR6v0611_Y_009-bkkpn2245}
+  - {type: voice, offset: 8643, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 8644, content: ), id: KR6v0611_Y_009-bkkpn2246}
   - {type: punctuation, offset: 8644, content: │, id: KR6v0611_Y_009-bkkpn2247}
   - {type: punctuation, offset: 8644, content: │, id: KR6v0611_Y_009-bkkpn2248}
   - {type: punctuation, offset: 8646, content: (, id: KR6v0611_Y_009-bkkpn2249}
+  - {type: voice, offset: 8646, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 8647, content: ), id: KR6v0611_Y_009-bkkpn2250}
   - {type: punctuation, offset: 8647, content: │, id: KR6v0611_Y_009-bkkpn2251}
   - {type: punctuation, offset: 8647, content: │, id: KR6v0611_Y_009-bkkpn2252}
   - {type: punctuation, offset: 8649, content: (, id: KR6v0611_Y_009-bkkpn2253}
+  - {type: voice, offset: 8649, length: 3, name: note, id: n3}
   - {type: punctuation, offset: 8652, content: ), id: KR6v0611_Y_009-bkkpn2254}
   - {type: punctuation, offset: 8652, content: │, id: KR6v0611_Y_009-bkkpn2255}
   - {type: punctuation, offset: 8652, content: │, id: KR6v0611_Y_009-bkkpn2256}
   - {type: punctuation, offset: 8654, content: (, id: KR6v0611_Y_009-bkkpn2257}
+  - {type: voice, offset: 8654, length: 5, name: note, id: n4}
   - {type: punctuation, offset: 8659, content: ), id: KR6v0611_Y_009-bkkpn2258}
   - {type: punctuation, offset: 8659, content: │, id: KR6v0611_Y_009-bkkpn2259}
   - {type: punctuation, offset: 8659, content: │, id: KR6v0611_Y_009-bkkpn2260}
   - {type: punctuation, offset: 8661, content: (, id: KR6v0611_Y_009-bkkpn2261}
+  - {type: voice, offset: 8661, length: 2, name: note, id: n5}
   - {type: punctuation, offset: 8663, content: ), id: KR6v0611_Y_009-bkkpn2262}
   - {type: punctuation, offset: 8663, content: │, id: KR6v0611_Y_009-bkkpn2263}
   - {type: line-break, offset: 8663, content: '', id: KR6v0611_Y_009-0436a16, ed: 'Y', 'n': 0436a16}
@@ -7729,4 +7734,4 @@ markers:
   - {type: line-break, offset: 18011, content: '', id: KR6v0611_Y_009-0468a08, ed: 'Y', 'n': 0468a08}
   - {type: line-break, offset: 18011, content: '', id: KR6v0611_Y_009-0468a09, ed: 'Y', 'n': 0468a09}
   back: []
-hash: sha256:7e7ab5e8a39b691ae2409be77b08c08e4cf36261b291771294cd9d97cc3fcb50
+hash: sha256:2adde2f02bf3df056d93b2b173926b858a346b4ece46cd7b5c95bc6b6b75eaf4
